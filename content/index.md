@@ -9,8 +9,8 @@ tags:
 
 ## 软件工程 · AI DevOps
 
-- [[engineering/ai-devops/platform-design|AI DevOps 平台设计]] · 怎样从一次代码变更追到测试证据与发布决策？
-- [[engineering/ai-devops/learning-path|AI DevOps 十二周学习路线]] · 用 Go 做一个变更影响分析与回归推荐原型。
+- [[engineering/ai-devops/platform-design|AI DevOps 平台设计]] · 梳理研发、测试、运维的系统边界、权限和故障恢复。
+- [[engineering/ai-devops/learning-path|从零设计 AI DevOps 平台的能力清单与十二周学习路线]] · 按架构决策补齐知识，每周交付一项评审成果。
 
 ## 思维与成长
 
