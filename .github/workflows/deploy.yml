@@ -22,6 +22,13 @@ jobs:
       - uses: quartz-community/action@3bece8acc3f94316e0f0962d70d22f98125c52bc
         with:
           quartz-version: "5.5.0"
+          upload-pages-artifact: "false"
+          output: public
+      - name: Apply notebook theme
+        run: python3 theme/render.py public
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
 
   deploy:
     permissions:

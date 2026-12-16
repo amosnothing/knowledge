@@ -4,6 +4,19 @@ configuration:
   baseUrl: amosnothing.github.io/knowledge
   locale: zh-CN
   analytics: null
+  theme:
+    fontOrigin: local
+    colors:
+      lightMode:
+        light: "#ffffff"
+        secondary: "#167368"
+        dark: "#182a2c"
+        darkgray: "#38494b"
+      darkMode:
+        light: "#141a1d"
+        dark: "#edf4f3"
+        darkgray: "#cbd7d7"
+        secondary: "#7ad8c6"
 plugins:
   - source: "@quartz-community/footer"
     enabled: false
