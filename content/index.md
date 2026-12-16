@@ -18,6 +18,7 @@ tags:
 
 ## 知识管理
 
+- [[engineering/enterprise-knowledge-base|企业知识库实施方案]] · 从退券问题看知识建模、权限、检索评估与上线验收。
 - [[linking|如何给笔记添加双向链接]] · 用一个问题串起不同的笔记。
 
 [返回个人主页](https://amosnothing.github.io/)
