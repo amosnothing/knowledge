@@ -1,0 +1,13 @@
+extends: default
+configuration:
+  pageTitle: 个人知识库
+  baseUrl: amosnothing.github.io/knowledge
+  locale: zh-CN
+  analytics: null
+plugins:
+  - source: "@quartz-community/footer"
+    enabled: false
+  - source: "@quartz-community/cname"
+    enabled: false
+  - source: "@quartz-community/og-image"
+    enabled: false
