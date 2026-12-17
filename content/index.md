@@ -12,6 +12,10 @@ tags:
 - [[engineering/ai-devops/platform-design|AI DevOps 平台设计]] · 梳理研发、测试、运维的系统边界、权限和故障恢复。
 - [[engineering/ai-devops/learning-path|从零设计 AI DevOps 平台的能力清单与十二周学习路线]] · 按架构决策补齐知识，每周交付一项评审成果。
 
+## AI 评估与治理
+
+- [[engineering/ai-evaluation-dataset|怎样建立独立可信的 AI 评估集]] · 先定义判据，再用反例检查错误预期、同源题和答案泄漏。
+
 ## 思维与成长
 
 - [[thinking/deep-thinking|如何提高深度思考能力]] · 用一道分支比较题练习检验判断，附十五分钟日常练习。
