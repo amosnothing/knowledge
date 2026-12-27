@@ -22,6 +22,9 @@ tags:
 
 ## 知识管理
 
+- [[engineering/knowledge-page-lifecycle|企业知识页的生成、审核与持续维护]] · 规定证据绑定、风险分级、生命周期和模型与人工分工。
+- [[engineering/code-test-traceability|代码与自动化测试用例的精细关联]] · 用行为 ID、代码对象、测试用例和执行证据建立可追溯关系。
+
 - [[engineering/enterprise-knowledge-base|企业知识库实施方案]] · 从退券问题看知识建模、权限、检索评估与上线验收。
 - [[linking|如何给笔记添加双向链接]] · 用一个问题串起不同的笔记。
 
