@@ -321,14 +321,14 @@ tags:
 
 例如人事制度与财务制度都提到「补贴」。当员工询问出差补贴时，先确认地区和出差时间，再关联人事的资格条款与财务的报销限额。两者各自有独立的生效日期和负责人。验收时必须覆盖「资格符合但超过限额」和「只能查看其中一份制度」两类问题，避免系统仅凭一份材料给出完整审批结论。
 
-## 参考与口径
+## 参考来源与口径
 
 - [Microsoft Azure Architecture Center · 切块设计](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-chunking-phase) 讨论结构、语义和切块取舍。
 - [Microsoft Azure Architecture Center · 端到端评估](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-llm-evaluation-phase) 讨论利用率与完整性的联合判断。本文的有效引用块占比为自定义代理指标。
 - [Microsoft Learn · 文档级访问控制](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) 可用于核对检索时的权限过滤设计。
 - [OWASP · RAG Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html) 可用于补充接入、检索、生成和失败处理的安全测试。
 
-## 补充参考来源
+### 补充参考来源
 
 - [NIST · AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)：企业 AI 风险治理和持续管理。
 - [Microsoft · RAG Chunking Phase](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-chunking-phase)：切块策略、结构和成本取舍。
