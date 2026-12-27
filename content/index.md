@@ -18,7 +18,14 @@ tags:
 
 ## 思维与成长
 
-- [[thinking/deep-thinking|如何提高深度思考能力]] · 用一道分支比较题练习检验判断，附十五分钟日常练习。
+- [[thinking/deep-thinking|如何提高深度思考能力]] · 从具体困惑出发，用预测、证据和小行动改进判断。
+- [[thinking/important-decisions|如何做一次重要决定]] · 用关键假设、情景和停止规则降低决定风险。
+- [[thinking/correlation-causation|如何区分相关、因果和巧合]] · 用对照、替代解释和反事实检查因果判断。
+
+## 心理学 · 自我调节
+
+- [[psychology/cognitive-biases|认知偏差不是性格缺陷：如何校正自己的判断]] · 识别常见偏差，并在重要决定前增加具体检查。
+- [[psychology/emotional-regulation|情绪很强烈时，怎样先恢复行动能力]] · 区分事实与解释，用小行动恢复处理问题的能力。
 
 ## 知识管理
 
