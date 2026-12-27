@@ -116,3 +116,10 @@ flowchart TD
 - [CNCF 平台工程白皮书](https://tag-app-delivery.cncf.io/whitepapers/platforms/)
 - [Google SRE 灰度发布实践](https://sre.google/workbook/canarying-releases/)
 - [DORA 软件交付度量](https://dora.dev/guides/dora-metrics/)
+
+## 参考来源
+
+- [DORA · Four Keys](https://dora.dev/guides/dora-metrics-four-keys/)：软件交付性能指标及其使用边界。
+- [Google SRE Workbook · Canarying Releases](https://sre.google/workbook/canarying-releases/)：灰度发布、观察期和停止条件。
+- [CNCF · Platforms White Paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/)：平台工程的服务边界和开发者体验。
+- [NIST · AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)：AI 系统的风险、治理和审计要求。

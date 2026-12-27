@@ -327,3 +327,10 @@ tags:
 - [Microsoft Azure Architecture Center · 端到端评估](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-llm-evaluation-phase) 讨论利用率与完整性的联合判断。本文的有效引用块占比为自定义代理指标。
 - [Microsoft Learn · 文档级访问控制](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) 可用于核对检索时的权限过滤设计。
 - [OWASP · RAG Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html) 可用于补充接入、检索、生成和失败处理的安全测试。
+
+## 补充参考来源
+
+- [NIST · AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)：企业 AI 风险治理和持续管理。
+- [Microsoft · RAG Chunking Phase](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-chunking-phase)：切块策略、结构和成本取舍。
+- [Microsoft · RAG LLM Evaluation Phase](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-llm-evaluation-phase)：利用率、完整性和端到端评估。
+- [OWASP · RAG Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html)：RAG 数据接入、检索、生成和输出安全。

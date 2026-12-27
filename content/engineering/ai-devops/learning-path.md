@@ -109,3 +109,11 @@ tags:
 1. 用《领域驱动设计精粹》和《软件架构基础》练习边界划分，对照 [Backstage](https://github.com/backstage/backstage) 研究服务目录。
 2. 用《持续交付》《数据密集型应用系统设计》和 [Google SRE 工作手册](https://sre.google/workbook/table-of-contents/) 推演发布、故障和恢复。
 3. 结合 Chip Huyen 的《AI Engineering》设计评估实验，用《Accelerate》复核交付收益。
+
+## 参考来源
+
+- [DORA · Accelerate State of DevOps](https://dora.dev/research/)：交付性能、稳定性和平台投入的度量背景。
+- [Google SRE Workbook](https://sre.google/workbook/table-of-contents/)：服务可靠性、发布和故障处理。
+- [Martin Kleppmann · Designing Data-Intensive Applications](https://dataintensive.net/)：数据系统、消息、存储和一致性。
+- [Chip Huyen · AI Engineering](https://www.oreilly.com/library/view/ai-engineering/9781098166298/)：模型应用、评估和成本控制。
+- [NIST · Artificial Intelligence Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)：AI 风险治理与责任边界。

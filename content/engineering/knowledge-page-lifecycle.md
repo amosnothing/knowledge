@@ -189,3 +189,10 @@ published -> needs_reverify -> superseded -> archived
 ## 10. 与总体方案的关系
 
 总体架构、检索、权限、删除和评估见 [[engineering/enterprise-knowledge-base|企业知识库实施方案]]。
+
+## 参考来源
+
+- [NIST · AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)：AI 生命周期、责任、风险和治理。
+- [NIST · Generative AI Profile](https://www.nist.gov/itl/ai-risk-management-framework/ai-rmf-generative-ai-profile)：生成式 AI 的评估、内容溯源和风险控制。
+- [Microsoft · RAG LLM Evaluation Phase](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-llm-evaluation-phase)：上下文利用率、完整性和评估闭环。
+- [OWASP · RAG Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html)：文档、权限、检索和输出的安全边界。

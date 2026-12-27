@@ -120,3 +120,9 @@ description: 用选项、不可逆成本、关键假设和小规模验证，减�
 
 涉及法律、重大健康、全部积蓄、他人安全或不可逆责任时，不要只靠个人分析。先找具备相应责任和专业能力的人核验事实，再由真正承担后果的人作决定。
 
+
+## 参考来源
+
+- [Annie Duke · Thinking in Bets](https://www.penguinrandomhouse.com/books/552885/thinking-in-bets-by-annie-duke/)：在不确定条件下区分决定质量和结果运气。
+- [Chip Heath and Dan Heath · Decisive](https://heathbrothers.com/books/decisive/)：扩大选择、检验现实、拉开距离和准备失败。
+- [Daniel Kahneman, Dan Lovallo and Olivier Sibony · Before You Make That Big Decision](https://hbr.org/2011/06/before-you-make-that-big-decision)：重大决定中的情景、过度自信和事前复盘。

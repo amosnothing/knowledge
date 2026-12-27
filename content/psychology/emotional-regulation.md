@@ -88,3 +88,10 @@ description: 不压抑情绪，也不让情绪直接替自己做决定，用识�
 ~~~
 
 这套方法不是要求你永远冷静，而是给情绪和行动之间增加一个缓冲区。
+
+## 参考来源
+
+- [James J. Gross, Handbook of Emotion Regulation](https://www.guilford.com/books/Handbook-of-Emotion-Regulation/James-Gross/9781462517185)：情绪调节过程和研究综述。
+- [Greenberger and Padesky, Mind Over Mood](https://www.guilford.com/books/Mind-Over-Mood/Greenberger-Padesky/9781462520428)：认知、情绪、行为记录和 CBT 练习。
+- [NHS · Every Mind Matters](https://www.nhs.uk/every-mind-matters/)：面向公众的压力、焦虑和心理健康建议。
+- [NIMH · Caring for Your Mental Health](https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health)：何时寻求专业帮助和日常心理健康维护。

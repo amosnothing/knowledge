@@ -189,3 +189,10 @@ checks:
 知识页可以引用 behavior_id，问答时再展开当前有效的代码、测试和运行证据。这样可以分别处理业务规则、当前代码、验证结果和版本有效性。
 
 总体知识库架构见 [[engineering/enterprise-knowledge-base|企业知识库实施方案]]，AI 评估集见 [[engineering/ai-evaluation-dataset|怎样建立独立可信的 AI 评估集]]。
+
+## 参考来源
+
+- [ISTQB Glossary · Traceability](https://glossary.istqb.org/en_US/term/traceability)：需求、测试条件、用例和结果之间的可追溯性。
+- [ISO/IEC/IEEE 29119-1](https://www.iso.org/standard/45142.html)：软件测试概念、过程和测试文档的标准体系。
+- [Go · Cover story](https://go.dev/blog/cover)：代码覆盖率的基本实现和限制。
+- [Martin Fowler · Test Coverage](https://martinfowler.com/bliki/TestCoverage.html)：覆盖率指标不能单独代表测试质量。

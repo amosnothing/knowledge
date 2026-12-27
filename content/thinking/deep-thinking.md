@@ -97,3 +97,9 @@ D 新增 pay.go
 ```
 
 一周后，挑一张预测落空的卡片重读。试着补完这句话「我当时把 ____ 当成了事实，其实我只知道 ____」。能把这两个空填得越来越具体，就能看见自己的判断是怎样变化的。
+
+## 参考来源
+
+- [Brown, Roediger and McDaniel · Make It Stick](https://www.hup.harvard.edu/books/9780674729018/make-it-stick)：提取练习、间隔学习和迁移。
+- [Julia Galef · The Scout Mindset](https://us.macmillan.com/books/9781250133508/thescoutmindset)：检验信念、寻找反证和修正判断。
+- [Open University · Learning how to learn](https://www.open.edu/openlearn/education-development/learning/how-learn/content-section-overview)：学习策略和反思练习的公开课程材料。

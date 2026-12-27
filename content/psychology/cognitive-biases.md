@@ -97,3 +97,9 @@ description: 识别确认偏误、沉没成本、可得性偏差和过度自信�
 
 偏差检查不是让人永远犹豫，而是把最容易出错的地方暴露出来，再决定是否值得继续分析。
 
+
+## 参考来源
+
+- [Daniel Kahneman · Thinking, Fast and Slow](https://us.macmillan.com/books/9780374533557/thinkingfastandslow)：启发式、偏差和过度自信的系统性介绍。
+- [Tversky and Kahneman · Judgment under Uncertainty](https://www.science.org/doi/10.1126/science.185.4157.1124)：代表性、可得性和锚定等启发式研究。
+- [Nobel Prize · Daniel Kahneman](https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/lecture/)：不确定条件下判断与决策的学术背景。

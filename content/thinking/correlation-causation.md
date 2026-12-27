@@ -93,3 +93,9 @@ description: 面对“做了某件事之后结果变好”的说法，检查时�
 
 这张卡不能证明因果，但能阻止你把观察直接写成结论。重要决定还需要更严格的数据设计和专业分析。
 
+
+## 参考来源
+
+- [Scott Cunningham · Causal Inference: The Mixtape](https://mixtape.scunning.com/)：因果图、反事实、对照和研究设计。
+- [Hernán and Robins · Causal Inference: What If](https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/)：因果推断的系统教材，提供免费在线版本。
+- [NIST/SEMATECH e-Handbook · Exploratory Data Analysis](https://www.itl.nist.gov/div898/handbook/)：数据比较、趋势和异常分析的基础参考。

@@ -171,3 +171,10 @@ RAG 的业务规则原文可能同时被开发题和验收题引用。若目标�
 另一位评审者应能复现输入快照，找到每项判据的来源，解释争议处理，并对植入的错误预期、同源题和未来信息给出处理结果。团队也应能展示基线与模型的逐题差异，而不只交一张总分表。
 
 通过这些检查后，再用这套判据讨论模型升级和上线范围。它能提供可追溯的决策依据，能否代表实际业务仍取决于样本覆盖、规则变化和后续试用反馈。
+
+## 参考来源
+
+- [OpenAI · Evaluation best practices](https://platform.openai.com/docs/guides/evals)：任务定义、数据集、人工评审和回归评估。
+- [scikit-learn · Common pitfalls: data leakage](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage)：训练、调优和评估之间的数据泄漏。
+- [NIST · AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)：评估、风险记录和持续监控。
+- [RAGAS · Metrics](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/)：RAG 评估指标的定义与实现参考。本文的指标口径仍以正文为准。
